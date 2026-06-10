@@ -1,0 +1,48 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Демо-фото Шумоизоляция для Audi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071321"/>
+      <stop offset="0.48" stop-color="#0d233a"/>
+      <stop offset="1" stop-color="#050b14"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="18%" r="62%">
+      <stop offset="0" stop-color="#26d9ff" stop-opacity="0.48"/>
+      <stop offset="0.42" stop-color="#26d9ff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#26d9ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="30" stdDeviation="28" flood-color="#000" flood-opacity="0.42"/>
+    </filter>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M54 0H0v54" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <ellipse cx="650" cy="672" rx="520" ry="70" fill="#000" opacity="0.34" filter="url(#blur)"/>
+  <g filter="url(#softShadow)">
+    <path d="M192 516c42-95 129-154 258-176h292c122 20 209 78 260 176l-37 82H232l-40-82z" fill="#111f31" stroke="#7ecfff" stroke-opacity="0.24" stroke-width="3"/>
+    <path d="M334 486c42-54 95-82 160-86h206c65 5 119 34 162 86H334z" fill="#172f49" stroke="#26d9ff" stroke-opacity="0.42" stroke-width="4"/>
+    <path d="M270 558h660" stroke="#26d9ff" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+    <path d="M306 592h588" stroke="#a9bdd1" stroke-width="5" stroke-linecap="round" opacity="0.62"/>
+    <circle cx="348" cy="596" r="58" fill="#07111d" stroke="#d7f8ff" stroke-opacity="0.35" stroke-width="10"/>
+    <circle cx="852" cy="596" r="58" fill="#07111d" stroke="#d7f8ff" stroke-opacity="0.35" stroke-width="10"/>
+    <circle cx="348" cy="596" r="24" fill="#26d9ff" opacity="0.82"/>
+    <circle cx="852" cy="596" r="24" fill="#26d9ff" opacity="0.82"/>
+  </g>
+  <g opacity="0.9">
+    <rect x="90" y="86" width="350" height="118" rx="28" fill="#ffffff" fill-opacity="0.075" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="122" y="136" fill="#f4fbff" font-family="Arial, sans-serif" font-size="38" font-weight="700">Audi</text>
+    <text x="122" y="176" fill="#b9d3e8" font-family="Arial, sans-serif" font-size="24">Шумоизоляция</text>
+  </g>
+  <g transform="translate(794 88)">
+    <rect width="278" height="92" rx="28" fill="#26d9ff" fill-opacity="0.14" stroke="#26d9ff" stroke-opacity="0.38"/>
+    <circle cx="48" cy="46" r="22" fill="#26d9ff" opacity="0.86"/>
+    <path d="M38 46h20M48 36v20" stroke="#071321" stroke-width="5" stroke-linecap="round"/>
+    <text x="86" y="39" fill="#f4fbff" font-family="Arial, sans-serif" font-size="21" font-weight="700">Демо-фото</text>
+    <text x="86" y="66" fill="#b9d3e8" font-family="Arial, sans-serif" font-size="18">для проверки галереи</text>
+  </g>
+  <path d="M126 706C284 664 421 644 538 646c149 2 305 26 536 72" fill="none" stroke="#26d9ff" stroke-width="3" stroke-opacity="0.28"/>
+</svg>
